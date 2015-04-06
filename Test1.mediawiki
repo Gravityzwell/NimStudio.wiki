@@ -5,3 +5,6 @@ Images via repo
 
 <a href="https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/screen1.png" target="_blank"><img  style="border:5px solid black" src="https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/screen1.png" 
 alt="screen1" width="68" height="74"/></a>
+
+[[File:https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/screen1.png|frame|caption]]
+text text text ...
