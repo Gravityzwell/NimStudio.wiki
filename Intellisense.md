@@ -19,6 +19,7 @@ NimStudio supports the following intellisense features:
       ![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-quickinfo.png)
 
 ######Notes
+***
 NimStudio uses nimsuggest.exe to process intellisense completions.
 * The 0.10.2 binary does not include nimsuggest. Use the development version. This will require building the source yourself, or find a pre-built binary.
 * NumStudio automatically creates, and updates, a file "nimstudio_base.nim" in the folder of the first code file. It contains an import statement for all open code files, and is used by nimsuggest.
