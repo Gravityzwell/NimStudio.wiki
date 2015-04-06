@@ -8,13 +8,11 @@ NimStudio supports the following intellisense features:
 <br/>
 - **_Signature Help_**<br/>
   Displays signature help, with overloads and procedure help.<br/>
-  ![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-sighelp1.png)
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-sighelp1.png)
 
-- **_Quick Info_**
-
-   Displays variable type:
-
-      ![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-quickinfo.png)
+- **_Quick Info_**<br/>
+  Displays variable type:<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-quickinfo.png)
 
 ######Notes
 ***
