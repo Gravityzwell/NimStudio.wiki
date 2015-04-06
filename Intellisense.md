@@ -6,6 +6,17 @@ NimStudio supports the following intellisense features:
 
       ![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-statement2-1.png)
 
+- *Signature Help*
+
+   Displays signature help, with overloads and procedure help.
+
+      ![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-sighelp1.png)
+
+- *Quick Info*
+
+   Displays variable type:
+
+      ![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-quickinfo.png)
 
 NimStudio uses nimsuggest.exe to process intellisense completions.
 * The 0.10.2 binary does not include nimsuggest. Use the development version. This will require building the source yourself, or find a pre-built binary.
