@@ -1,8 +1,10 @@
 ######NimStudio supports the following intellisense features:
----
-- Statement Completion
----
-![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-statement2-1.png)
+***
+- *Statement Completion*
+
+   Test1
+
+      ![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-statement2-1.png)
 
 NimStudio uses nimsuggest.exe to process intellisense completions.
 * The 0.10.2 binary does not include nimsuggest. Use the development version. This will require building the source yourself, or find a pre-built binary.
