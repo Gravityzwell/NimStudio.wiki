@@ -1,6 +1,6 @@
 ***
 NimStudio supports the following intellisense features:
-- *List Members*
+- *_List Members_*
 
    Lists relevant procedures. Overloaded procs are automatically condensed. If a procedure has help text, it is displayed, along with overloaded signatures (if any).
 
