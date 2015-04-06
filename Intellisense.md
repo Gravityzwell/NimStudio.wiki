@@ -1,6 +1,7 @@
-NimStudio supports the following intellisense features:
+######NimStudio supports the following intellisense features:
 ---
-* Statement Completion
+- Statement Completion
+---
 ![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-statement2-1.png)
 
 NimStudio uses nimsuggest.exe to process intellisense completions.
