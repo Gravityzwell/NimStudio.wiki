@@ -7,3 +7,6 @@ See:
 &nbsp;&nbsp;&nbsp;[Getting Started](https://github.com/Gravityzwell/NimStudio/wiki/Getting-Started)
 
 &nbsp;&nbsp;&nbsp;[Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense)
+
+&nbsp;&nbsp;&nbsp;[Roadmap](https://github.com/Gravityzwell/NimStudio/wiki/Roadmap)
+
