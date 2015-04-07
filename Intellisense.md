@@ -23,7 +23,7 @@ NimStudio supports the following intellisense features:
 ######Notes<br/>
 NimStudio uses nimsuggest.exe to process intellisense completions.
 * The 0.10.2 binary does not include nimsuggest. Use the development version. This will require building the source yourself, or find a pre-built binary.
-* NimStudio does not (yet) automatically initiate intellisense, either by mouse hover, or by typing parens.
+* NimStudio does not (yet) automatically initiate intellisense, either by mouse hover, or by typing.
   `Edit->Intellisense` lists the commands, and their keystrokes. The defaults are:<br/>
   &nbsp;&nbsp;&nbsp;List Members: `Ctrl+J`<br/>
   &nbsp;&nbsp;&nbsp;Parameter Info: `Ctrl+Shift+Space`<br/>
