@@ -13,6 +13,12 @@ NimStudio supports the following intellisense features:
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-sighelp2.png)
 <br/>
 <br/>
+- **_Word Completion_**<br/>
+  Completes a partially entered symbol:<br/>
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/intell-word.png)
+<br/>
+<br/>
 - **_Quick Info_**<br/>
   Displays variable type:<br/>
 
