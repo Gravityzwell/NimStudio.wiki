@@ -17,12 +17,13 @@ NimStudio must be able to find Nim.exe and Nimsuggest.exe. If these are in the p
 `Tools->NimStudio->Options Load`
 
 - **Compile/Run**<br/>
-NimStudio does not yet support projects (and a lot of other things). To compile+run a .nim file, add a Visual Studio "External Tool" as follows:<br/>
-  - Tools->External Tools->Add
-  - Title: NimStudio Compile
-  - Command: cmd.exe
+NimStudio does not yet support projects (and a lot of other things). To compile+run a .nim file, add a Visual Studio "External Tool" as follows:
+
+  Tools->External Tools->Add<br/>
+  - Title: `NimStudio Compile`
+  - Command: `cmd.exe`
   - Arguments: (*Note*: The following is a single line. Substitute your path to nim.exe and vcvars if necessary)<br/>
 `/c ""c:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\vcvars32.bat" & del $(ItemDir)$(ItemFileName).exe 2>nul & "c:\Nim\bin\nim.exe" c $(ItemPath) & echo ****Running**** & $(ItemDir)$(ItemFileName).exe"`
-  - Initial Directory: $(ItemDir)
-  - Use Output window: Checked
+  - Initial Directory: `$(ItemDir)`
+  - Use Output window: `Checked`
 
