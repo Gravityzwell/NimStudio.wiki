@@ -10,3 +10,4 @@ See:
 
 &nbsp;&nbsp;&nbsp;[Roadmap](https://github.com/Gravityzwell/NimStudio/wiki/Roadmap)
 
+&nbsp;&nbsp;&nbsp;[Your Help](https://github.com/Gravityzwell/NimStudio/wiki/Your-Help)
