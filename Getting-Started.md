@@ -19,7 +19,7 @@ NimStudio must be able to find Nim.exe and Nimsuggest.exe. If these are in the p
 - **Compile/Run**<br/>
 NimStudio does not yet support projects (and a lot of other things). To compile+run a .nim file, add a Visual Studio "External Tool" as follows:
 
-  Tools->External Tools->Add<br/>
+  `Tools->External Tools->Add`<br/>
   - Title: `NimStudio Compile`
   - Command: `cmd.exe`
   - Arguments: (*Note*: The following is a single line. Substitute your path to nim.exe and vcvars if necessary)<br/>
