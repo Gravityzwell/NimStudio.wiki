@@ -31,3 +31,5 @@ NimStudio does not yet support projects (and a lot of other things). To compile+
 </ul></ul>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/compile1.png)
+
+Also see the [Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense) page.
