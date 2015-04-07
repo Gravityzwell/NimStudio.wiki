@@ -21,8 +21,8 @@ NimStudio does not yet support projects (and a lot of other things). To compile+
   - Tools->External Tools->Add
   - Title: NimStudio Compile
   - Command: cmd.exe
-  - Arguments: (*Note*: substitute your path to nim.exe and vcvars if necessary)<br/>
-`/c ""c:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\vcvars32.bat" & del $(ItemDir)$(ItemFileName).exe 2>nul& "c:\Nim\bin\nim.exe" c $(ItemPath) & echo ****Running**** & $(ItemDir)$(ItemFileName).exe"`
+  - Arguments: (*Note*: The following is a single line. Substitute your path to nim.exe and vcvars if necessary)<br/>
+`/c ""c:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\vcvars32.bat" & del $(ItemDir)$(ItemFileName).exe 2>nul & "c:\Nim\bin\nim.exe" c $(ItemPath) & echo ****Running**** & $(ItemDir)$(ItemFileName).exe"`
+  - Initial Directory: $(ItemDir)
+  - Use Output window: Checked
 
-&nbsp;&nbsp;&nbsp;&nbsp;2) bbb
-3.
