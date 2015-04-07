@@ -8,7 +8,7 @@
 * Recruit testers, reviewers, contributors
 
 #####Planned:<br/>
-A lot of work is planned and remains to be done. Some of the key items are:d
+A lot of work is planned and remains to be done. Some of the key items are:
 
 * Project support
 * Debugging
