@@ -1,7 +1,7 @@
 #####Currently Working:
-[Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense) works fairly well, and makes NimStudio useful as it is (to me). There's definitely work to be done. Feel free to report any issues.
+* [Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense) works fairly well, and makes NimStudio useful as it is (to me). There's definitely work to be done. Feel free to report any issues.
 
-Symbol tagging works, but only for primitive types.
+* Symbol tagging works, but only for primitive types.
 
 #####Ongoing:<br/>
 * Identifying and resolving bugs 
