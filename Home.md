@@ -1,5 +1,9 @@
-NimStudio - Nim programming language for Visual Studio
+***
+#####NimStudio
+The [Nim](http://nim-lang.org/index.html) programming language for Visual Studio
+***
+See:
 
-[Getting Started](https://github.com/Gravityzwell/NimStudio/wiki/Getting-Started)
+&nbsp;&nbsp;&nbsp;[Getting Started](https://github.com/Gravityzwell/NimStudio/wiki/Getting-Started)
 
-[Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense)
+&nbsp;&nbsp;&nbsp;[Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense)
