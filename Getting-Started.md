@@ -6,3 +6,8 @@
 - [Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense) and highlighting work as expected with any `.nim` file.
 
 - NimStudio requires the [development](https://github.com/Araq/Nim) version of Nim.exe and Nimsuggest.exe. Windows binaries are not currently provided via the [download page](http://nim-lang.org/download.html). To build the development version, download the pre-built 0.10.2 binaries, and use these to build the development version. More info [here](https://github.com/Araq/Nim/blob/devel/readme.md). I might include binaries at some point.
+
+- NimStudio must be able to find Nim.exe and Nimsuggest.exe. If these are in the path, or c:\nim\bin, then NimStudio will detect them automatically. If not, enter the paths manually via:<br/> 
+`Tools->NimStudio->Options Edit`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Then <br/>
+`Tools->NimStudio->Options Load`
