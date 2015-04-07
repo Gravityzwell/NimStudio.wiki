@@ -3,11 +3,17 @@
 
 Symbol tagging works, but only for primitive types.
 
+#####Ongoing:<br/>
+* Identifying and resolving bugs 
+* Recruit testers, reviewers, contributors
+
 #####Planned:<br/>
-The list of things remaining is large. Some of the key items:
+A lot of work is planned and remains to be done.  
+
+Some of the key items are:d
 
 * Project support
 * Debugging
 * Watch variables
-* Better symbol/color tagging (ex: recognize sequences)
 * Debug expressions
+* Improved symbol/color tagging (ex: recognize sequences)
