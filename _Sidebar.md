@@ -1,4 +1,4 @@
-[Getting Started](https://github.com/Gravityzwell/NimStudio/wiki/Getting-Started)
+[**Getting Started**](https://github.com/Gravityzwell/NimStudio/wiki/Getting-Started)
 
 [Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense)
 
