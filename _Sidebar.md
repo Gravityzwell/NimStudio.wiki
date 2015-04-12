@@ -4,4 +4,4 @@
 
 [**Roadmap**](https://github.com/Gravityzwell/NimStudio/wiki/Roadmap)
 
-[**Your Help**]!(https://github.com/Gravityzwell/NimStudio/wiki/Your-Help)
+[**Your Help!**](https://github.com/Gravityzwell/NimStudio/wiki/Your-Help)
