@@ -1,10 +1,13 @@
 ***
-NimStudio Syntax Highlighting:
-- Keyword and standard data types
-- Procedures
-- Punctuation
+######NimStudio Syntax Highlighting:
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/syntaxhigh1.png)<br/><br/>
+- Keywords and standard data types 
+- Procedures 
+- Punctuation 
+<br/>
+<br/>
+&nbsp;&nbsp;&nbsp;![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/syntaxhigh1.png)
+
 <br/>
 <br/>
 - **_Word Completion_**<br/>
