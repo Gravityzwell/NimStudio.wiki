@@ -14,6 +14,6 @@
 
 ######Notes<br/>
 * The tokenizer is basic, but performs well, even for large files.
-* The defaults for NimLang Procedures and DataTypes may not be ideal. The available defaults are very limited (and I haven't figured out how to use RGB for defaults). Set them to your preference via ``Tools->Options->Environment->Fonts and Colors->NimLang *``
+* The defaults for NimLang Procedures and DataTypes may not be ideal. The available defaults are very limited (and I haven't figured out how to use RGB for defaults). Set them to your preference via<br/> ``Tools->Options->Environment->Fonts and Colors->NimLang *``
 * Procedure and data type highlighting can be improved. Imports could be scanned to parse procedure/data types to improve highlighting.
 * User defined types could be supported via XML/INI.
