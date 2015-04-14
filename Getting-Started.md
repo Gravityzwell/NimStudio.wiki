@@ -7,7 +7,7 @@ NimStudio requires the [development](https://github.com/Araq/Nim) version of Nim
 
   Pre-built binaries (use at your own risk) are provided [here](https://github.com/Gravityzwell/NimStudio/blob/master/Install/NimBin2015-04-14.zip?raw=true).<br/>These were built from the development branch on Apr-14-2015. Extract to `c:\nim`.
 
-  To build the development version yourself, see [this].(https://github.com/Araq/Nim/blob/devel/readme.md).
+  To build the development version yourself, see [this](https://github.com/Araq/Nim/blob/devel/readme.md).
 
 - **_Configure_**<br/>
 NimStudio must be able to find Nim.exe and Nimsuggest.exe. If these are in the path, or c:\nim\bin, then NimStudio will detect them automatically. If not, enter the paths manually via:<br/> 
