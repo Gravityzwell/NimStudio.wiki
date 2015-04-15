@@ -21,19 +21,14 @@ NimStudio must be able to find Nim.exe and Nimsuggest.exe. If these are in the p
 Download [nstest1.nim](https://github.com/Gravityzwell/NimStudio/blob/master/Install/nstest1.nim) and [nstest2.nim](https://github.com/Gravityzwell/NimStudio/blob/master/Install/nstest2.nim) from the [`Install`](https://github.com/Gravityzwell/NimStudio/tree/master/Install) folder. Open `nstest1.nim` in Visual Studio via `File->Open`, or drag and drop.
 
 - **_Compile/Run_**<br/>
-NimStudio does not yet support projects (and a lot of other things). To compile+run a .nim file, add a Visual Studio "External Tool" as follows:
+NimStudio does not yet support projects (and a lot of other things).
 
-  `Tools->External Tools->Add`<br/>
+ To compile/run `.nim` files, two entries are added to `Tools->External Tools`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/tools1.png)<br/>
 
-<ul><ul TYPE="disc">
-<li>Title: <code>NimStudio Compile</code>
-<li>Command: <code>cmd.exe</code>
-<li>Arguments: (<i><u>Note</u>: The following is a single line. Copy/paste does work.</i>. Substitute your path to nim.exe and vcvars if necessary)<br/>
-<code>/c ""c:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\vcvars32.bat" & del $(ItemDir)$(ItemFileName).exe 2>nul & "c:\Nim\bin\nim.exe" c $(ItemPath) & echo ****Running**** & $(ItemDir)$(ItemFileName).exe"</code>
-<li>Initial Directory: <code>$(ItemDir)</code>
-<li>Use Output window: <code>Checked</code>
-</ul></ul>
+ Results are piped to the Output window:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/tools2.png)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![This](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/compile1.png)
+ NOTE: The External Tools entries currently assume default paths to nim.exe and vcvars.bat. If necessary, update these for your configuration.
 
 Also see the [Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense) page.
