@@ -5,7 +5,7 @@
 Automatically create external tools menu entries to compile/run .nim files.
 
 - **Apr 14, 2015**<br/>
-Improved syntax highlighting<br/>
+Improved [syntax highlighting](https://github.com/Gravityzwell/NimStudio/wiki/Syntax-Highlighting)<br/>
 Bundled nim binaries
 
 - **Apr 12, 2015**<br/>
