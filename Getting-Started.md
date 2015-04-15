@@ -15,7 +15,7 @@ NimStudio must be able to find Nim.exe and Nimsuggest.exe. If these are in the p
 &nbsp;&nbsp;&nbsp;&nbsp;Then <br/>
 `Tools->NimStudio->Options Load`
 
- <i>Note</i>: nimsuggest.exe should be placed in the bin folder with nim.exe.
+ <i>Note</i>: nimsuggest.exe should be placed in the same folder as nim.exe.
 
 - **_Test Files_**<br/>
 Download [nstest1.nim](https://github.com/Gravityzwell/NimStudio/blob/master/Install/nstest1.nim) and [nstest2.nim](https://github.com/Gravityzwell/NimStudio/blob/master/Install/nstest2.nim) from the [`Install`](https://github.com/Gravityzwell/NimStudio/tree/master/Install) folder. Open `nstest1.nim` in Visual Studio via `File->Open`, or drag and drop.
