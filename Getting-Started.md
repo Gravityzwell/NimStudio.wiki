@@ -29,6 +29,6 @@ NimStudio does not yet support projects (and a lot of other things).
  Results are piped to the Output window:<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/Gravityzwell/NimStudio/blob/master/wiki/img/tools2.png)
 
- *NOTE*: The External Tools entries currently assume default paths to nim.exe and vcvars.bat. If necessary, update these for your configuration.
+ *NOTE*: The External Tools entries currently assume default paths to nim.exe and vcvars32.bat. If necessary, update these for your configuration.
 
 Also see the [Intellisense](https://github.com/Gravityzwell/NimStudio/wiki/Intellisense) page.
