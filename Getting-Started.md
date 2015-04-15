@@ -5,7 +5,7 @@ A [VSIX](https://github.com/Gravityzwell/NimStudio/blob/master/Install/NimStudio
 - **_Install Nim.exe and Nimsuggest.exe_**<br/>
 NimStudio requires the [development](https://github.com/Araq/Nim) version of Nim.exe and Nimsuggest.exe. These are not currently provided via the [download page](http://nim-lang.org/download.html). The 0.10.2 binaries are available, but these won't work with NimStudio. Specifically, 0.10.2 does not include nimsuggest.
 
-  Pre-built binaries (use at your own risk) are provided [here](https://github.com/Gravityzwell/NimStudio/blob/master/Install/NimBin2015-04-14.zip?raw=true).<br/>These were built from the development branch on Apr-14-2015. Extract to `c:\nim`.
+  Unofficial pre-built development binaries (use at your own risk) are provided [here](https://github.com/Gravityzwell/NimStudio/blob/master/Install/NimBin2015-04-14.zip?raw=true).<br/>These were built from the development branch on Apr-14-2015. Extract to `c:\nim`.
 
   To build the development version yourself, see [this](https://github.com/Araq/Nim/blob/devel/readme.md).
 
